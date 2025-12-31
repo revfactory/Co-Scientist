@@ -1,0 +1,156 @@
+{
+  "agent_id": "volta-coscientist-001",
+  "session_id": "demo-2024-12-31",
+  "reports": [
+    {
+      "id": "RPT-001",
+      "type": "status",
+      "timestamp": "2024-12-31T09:00:00Z",
+      "title": "탐색 시작",
+      "message": "전해질 후보군 탐색을 시작합니다. 총 15,847개의 조합 중 유망한 후보를 선별합니다.",
+      "status": "in_progress",
+      "progress": 0
+    },
+    {
+      "id": "RPT-002",
+      "type": "analysis",
+      "timestamp": "2024-12-31T09:00:05Z",
+      "title": "기준선 분석 완료",
+      "message": "LiPF6-EC/DMC 조합을 기준선(baseline)으로 설정했습니다. 전도도: 10.2 mS/cm, 안정성: 45점",
+      "status": "completed",
+      "data": {
+        "baseline_compound": "VOLTA-001",
+        "conductivity": 10.2,
+        "stability": 45
+      }
+    },
+    {
+      "id": "RPT-003",
+      "type": "hypothesis",
+      "timestamp": "2024-12-31T09:00:10Z",
+      "title": "가설 생성",
+      "message": "FSI 음이온 기반 리튬염이 PF6 대비 더 높은 전도도를 보일 것으로 예측됩니다. 문헌 분석 결과, FSI의 낮은 해리 에너지가 이온 이동도를 향상시킵니다.",
+      "status": "completed",
+      "hypothesis": {
+        "claim": "LiFSI 기반 전해질이 LiPF6 대비 15-20% 높은 전도도를 보인다",
+        "confidence": 0.78,
+        "supporting_refs": ["J. Electrochem. Soc. 2023", "Adv. Energy Mater. 2024"]
+      }
+    },
+    {
+      "id": "RPT-004",
+      "type": "simulation",
+      "timestamp": "2024-12-31T09:00:12Z",
+      "title": "시뮬레이션 진행 중",
+      "message": "분자 동역학(MD) 시뮬레이션을 통해 이온 전도도를 계산하고 있습니다...",
+      "status": "running",
+      "progress": 35,
+      "estimated_completion": "2분 후"
+    },
+    {
+      "id": "RPT-005",
+      "type": "discovery",
+      "timestamp": "2024-12-31T09:00:15Z",
+      "title": "유망 후보 발견",
+      "message": "LiFSI-EMC/FEC 조합이 기준선 대비 전도도 19% 향상, 안정성 51% 향상을 보였습니다. 추가 최적화가 필요합니다.",
+      "status": "completed",
+      "data": {
+        "compound": "VOLTA-006",
+        "improvement": {
+          "conductivity": "+19%",
+          "stability": "+51%"
+        }
+      }
+    },
+    {
+      "id": "RPT-006",
+      "type": "literature",
+      "timestamp": "2024-12-31T09:00:18Z",
+      "title": "문헌 탐색 결과",
+      "message": "Nature Energy 2024 논문에서 관련 연구를 발견했습니다. '첨가제 A'가 SEI 층 형성을 최적화하여 사이클 안정성을 크게 향상시킨다고 보고되었습니다.",
+      "status": "completed",
+      "reference": {
+        "journal": "Nature Energy",
+        "year": 2024,
+        "title": "Additive-enhanced electrolytes for next-generation lithium batteries",
+        "authors": ["Zhang, Y.", "Kim, S.", "Park, J."],
+        "key_finding": "첨가제 A 2% 추가 시 안정성 30% 향상",
+        "doi": "10.1038/s41560-024-01234-5"
+      }
+    },
+    {
+      "id": "RPT-007",
+      "type": "alert",
+      "timestamp": "2024-12-31T09:00:20Z",
+      "title": "연구자 확인 요청",
+      "message": "수석님, 기존 문헌(Nature Energy 2024)에 따르면, 현재 유망 조합(LiFSI-FEC/EMC)에 '첨가제 A'를 2% 섞으면 안정성이 30% 향상될 가능성이 있습니다. 시뮬레이션 큐에 추가할까요?",
+      "status": "pending_approval",
+      "action_required": true,
+      "options": [
+        {"id": "approve", "label": "승인 - 시뮬레이션 진행", "recommended": true},
+        {"id": "modify", "label": "수정 - 첨가제 비율 변경"},
+        {"id": "reject", "label": "거부 - 다른 경로 탐색"}
+      ],
+      "confidence": 0.85
+    },
+    {
+      "id": "RPT-008",
+      "type": "result",
+      "timestamp": "2024-12-31T09:00:25Z",
+      "title": "최적 후보 도출 완료",
+      "message": "LiFSI-FEC/EMC + 첨가제A(2%) 조합이 최적 후보로 선정되었습니다.",
+      "status": "completed",
+      "data": {
+        "compound": "VOLTA-STAR",
+        "final_metrics": {
+          "conductivity": 13.8,
+          "stability": 91,
+          "predicted_cycle_life": 2000,
+          "temperature_range": "-40°C ~ 80°C"
+        },
+        "comparison_to_baseline": {
+          "conductivity_improvement": "+35%",
+          "stability_improvement": "+102%"
+        }
+      },
+      "next_steps": [
+        "실험실 합성 검증 (Lab Synthesis)",
+        "실험 로봇에게 합성 명령 전송",
+        "추가 최적화 탐색 계속"
+      ]
+    },
+    {
+      "id": "RPT-009",
+      "type": "recommendation",
+      "timestamp": "2024-12-31T09:00:28Z",
+      "title": "다음 단계 제안",
+      "message": "최적 후보 물질 도출이 완료되었습니다. 예상 수명 사이클 2,000회 달성. 실험 로봇에게 합성 명령을 전송할까요?",
+      "status": "pending_approval",
+      "action_required": true,
+      "options": [
+        {"id": "synthesize", "label": "실험 로봇으로 합성 진행", "recommended": true},
+        {"id": "optimize", "label": "추가 최적화 탐색"},
+        {"id": "export", "label": "결과 보고서 내보내기"}
+      ]
+    }
+  ],
+  "ui_states": {
+    "thinking": {
+      "text": "Thinking...",
+      "alternatives": [
+        "Conductivity Analysis in progress...",
+        "Stability Screening...",
+        "Literature Search...",
+        "Hypothesis Generation...",
+        "Running MD Simulation..."
+      ]
+    },
+    "progress_messages": [
+      "분자 구조 최적화 중...",
+      "이온 전도도 계산 중...",
+      "안정성 평가 진행 중...",
+      "문헌 데이터베이스 검색 중...",
+      "후보군 필터링 중..."
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "project": "Project Volta",
+  "description": "차세대 2차전지 전해질 소재 발굴",
+  "created_at": "2024-12-31T09:00:00Z",
+  "total_candidates": 15847,
+  "screened": 1203,
+  "compounds": [
+    {
+      "id": "VOLTA-001",
+      "name": "LiPF6-EC/DMC",
+      "formula": "LiPF6 + EC/DMC (1:1)",
+      "description": "표준 리튬 헥사플루오로포스페이트 전해질",
+      "conductivity": 10.2,
+      "stability": 45,
+      "temperature_range": [-20, 60],
+      "cost_index": 1.0,
+      "status": "baseline",
+      "mol_file": "molecules/lipf6.mol"
+    },
+    {
+      "id": "VOLTA-002",
+      "name": "LiFSI-EMC",
+      "formula": "LiFSI + EMC",
+      "description": "리튬 비스(플루오로술포닐)이미드 기반",
+      "conductivity": 11.5,
+      "stability": 62,
+      "temperature_range": [-30, 70],
+      "cost_index": 1.8,
+      "status": "promising",
+      "mol_file": "molecules/lifsi.mol"
+    },
+    {
+      "id": "VOLTA-003",
+      "name": "LiTFSI-DOL/DME",
+      "formula": "LiTFSI + DOL/DME (1:1)",
+      "description": "리튬-황 배터리용 에테르 기반 전해질",
+      "conductivity": 8.7,
+      "stability": 71,
+      "temperature_range": [-40, 50],
+      "cost_index": 2.1,
+      "status": "promising",
+      "mol_file": "molecules/litfsi.mol"
+    },
+    {
+      "id": "VOLTA-004",
+      "name": "LiBOB-GBL",
+      "formula": "LiBOB + GBL",
+      "description": "리튬 비스옥살레이토보레이트",
+      "conductivity": 6.3,
+      "stability": 85,
+      "temperature_range": [-10, 80],
+      "cost_index": 1.5,
+      "status": "stable",
+      "mol_file": "molecules/libob.mol"
+    },
+    {
+      "id": "VOLTA-005",
+      "name": "LiDFOB-FEC/EMC",
+      "formula": "LiDFOB + FEC/EMC (3:7)",
+      "description": "리튬 디플루오로옥살레이토보레이트",
+      "conductivity": 9.8,
+      "stability": 78,
+      "temperature_range": [-25, 65],
+      "cost_index": 1.9,
+      "status": "candidate",
+      "mol_file": "molecules/lidfob.mol"
+    },
+    {
+      "id": "VOLTA-006",
+      "name": "LiFSI-DMC/FEC",
+      "formula": "LiFSI + DMC/FEC (9:1)",
+      "description": "플루오로에틸렌카보네이트 첨가 전해질",
+      "conductivity": 12.1,
+      "stability": 68,
+      "temperature_range": [-35, 65],
+      "cost_index": 2.0,
+      "status": "promising",
+      "mol_file": "molecules/lifsi_fec.mol"
+    },
+    {
+      "id": "VOLTA-007",
+      "name": "LiPF6-VC/EC/DMC",
+      "formula": "LiPF6 + VC + EC/DMC",
+      "description": "비닐렌카보네이트 첨가 표준 전해질",
+      "conductivity": 9.5,
+      "stability": 72,
+      "temperature_range": [-20, 60],
+      "cost_index": 1.2,
+      "status": "candidate",
+      "mol_file": "molecules/lipf6_vc.mol"
+    },
+    {
+      "id": "VOLTA-008",
+      "name": "LiFSI-EMITFSI",
+      "formula": "LiFSI + EMI-TFSI (IL)",
+      "description": "이온성 액체 기반 고안정성 전해질",
+      "conductivity": 5.2,
+      "stability": 95,
+      "temperature_range": [-50, 150],
+      "cost_index": 4.5,
+      "status": "high_stability",
+      "mol_file": "molecules/lifsi_il.mol"
+    },
+    {
+      "id": "VOLTA-009",
+      "name": "LiTFSI-PEO",
+      "formula": "LiTFSI + PEO (Solid)",
+      "description": "고체 폴리머 전해질",
+      "conductivity": 0.8,
+      "stability": 98,
+      "temperature_range": [20, 100],
+      "cost_index": 2.8,
+      "status": "solid_state",
+      "mol_file": "molecules/litfsi_peo.mol"
+    },
+    {
+      "id": "VOLTA-010",
+      "name": "LiFSI-SN/FEC",
+      "formula": "LiFSI + SN/FEC (4:1)",
+      "description": "석시노니트릴 기반 고전압 전해질",
+      "conductivity": 7.9,
+      "stability": 88,
+      "temperature_range": [-15, 75],
+      "cost_index": 2.3,
+      "status": "high_voltage",
+      "mol_file": "molecules/lifsi_sn.mol"
+    },
+    {
+      "id": "VOLTA-011",
+      "name": "LiPF6-PS/EC/DMC",
+      "formula": "LiPF6 + PS + EC/DMC",
+      "description": "프로판 술톤 첨가 전해질",
+      "conductivity": 9.1,
+      "stability": 75,
+      "temperature_range": [-20, 60],
+      "cost_index": 1.3,
+      "status": "candidate",
+      "mol_file": "molecules/lipf6_ps.mol"
+    },
+    {
+      "id": "VOLTA-012",
+      "name": "LiFSI-DMSO",
+      "formula": "LiFSI + DMSO",
+      "description": "DMSO 용매 기반 (리튬-공기용)",
+      "conductivity": 4.8,
+      "stability": 55,
+      "temperature_range": [0, 50],
+      "cost_index": 1.4,
+      "status": "experimental",
+      "mol_file": "molecules/lifsi_dmso.mol"
+    },
+    {
+      "id": "VOLTA-STAR",
+      "name": "LiFSI-FEC/EMC + Additive-A",
+      "formula": "LiFSI + FEC/EMC + 첨가제A (2%)",
+      "description": "Nature Energy 2024 기반 최적화 조합",
+      "conductivity": 13.8,
+      "stability": 91,
+      "temperature_range": [-40, 80],
+      "cost_index": 2.4,
+      "status": "optimal",
+      "mol_file": "molecules/optimal.mol",
+      "reference": {
+        "journal": "Nature Energy",
+        "year": 2024,
+        "title": "Additive-enhanced electrolytes for next-generation lithium batteries",
+        "doi": "10.1038/s41560-024-01234-5"
+      },
+      "predicted_cycle_life": 2000
+    }
+  ]
+}

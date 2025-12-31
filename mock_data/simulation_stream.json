@@ -1,0 +1,43 @@
+{
+  "description": "실시간 시뮬레이션 스트리밍용 데이터 - 순차적으로 UI에 표시",
+  "stream_interval_ms": 800,
+  "trials": [
+    {"trial_id": 401, "compound": "LiPF6-EC/PC", "conductivity": 9.8, "stability": 42, "timestamp": "2024-12-31T09:00:01Z"},
+    {"trial_id": 402, "compound": "LiPF6-EC/DMC", "conductivity": 10.2, "stability": 45, "timestamp": "2024-12-31T09:00:02Z"},
+    {"trial_id": 403, "compound": "LiFSI-EMC", "conductivity": 11.5, "stability": 62, "timestamp": "2024-12-31T09:00:03Z"},
+    {"trial_id": 404, "compound": "LiClO4-EC", "conductivity": 8.1, "stability": 38, "timestamp": "2024-12-31T09:00:04Z"},
+    {"trial_id": 405, "compound": "LiTFSI-DOL", "conductivity": 7.9, "stability": 68, "timestamp": "2024-12-31T09:00:05Z"},
+    {"trial_id": 406, "compound": "LiBF4-GBL", "conductivity": 5.4, "stability": 52, "timestamp": "2024-12-31T09:00:06Z"},
+    {"trial_id": 407, "compound": "LiFSI-DMC", "conductivity": 10.8, "stability": 58, "timestamp": "2024-12-31T09:00:07Z"},
+    {"trial_id": 408, "compound": "LiDFOB-EC", "conductivity": 8.9, "stability": 74, "timestamp": "2024-12-31T09:00:08Z"},
+    {"trial_id": 409, "compound": "LiFSI-FEC", "conductivity": 11.2, "stability": 66, "timestamp": "2024-12-31T09:00:09Z"},
+    {"trial_id": 410, "compound": "LiPF6-VC", "conductivity": 9.3, "stability": 71, "timestamp": "2024-12-31T09:00:10Z"},
+    {"trial_id": 411, "compound": "LiFSI-EMC/FEC", "conductivity": 12.1, "stability": 68, "timestamp": "2024-12-31T09:00:11Z"},
+    {"trial_id": 412, "compound": "LiBOB-PC", "conductivity": 5.8, "stability": 82, "timestamp": "2024-12-31T09:00:12Z"},
+    {"trial_id": 413, "compound": "LiTFSI-DME", "conductivity": 8.4, "stability": 69, "timestamp": "2024-12-31T09:00:13Z"},
+    {"trial_id": 414, "compound": "LiFSI-SN", "conductivity": 7.2, "stability": 85, "timestamp": "2024-12-31T09:00:14Z"},
+    {"trial_id": 415, "compound": "LiPF6-PS", "conductivity": 9.0, "stability": 73, "timestamp": "2024-12-31T09:00:15Z"},
+    {"trial_id": 416, "compound": "LiFSI-TFSI(IL)", "conductivity": 5.1, "stability": 94, "timestamp": "2024-12-31T09:00:16Z"},
+    {"trial_id": 417, "compound": "LiTFSI-PEO", "conductivity": 0.7, "stability": 97, "timestamp": "2024-12-31T09:00:17Z"},
+    {"trial_id": 418, "compound": "LiFSI-DMC/VC", "conductivity": 10.5, "stability": 70, "timestamp": "2024-12-31T09:00:18Z"},
+    {"trial_id": 419, "compound": "LiDFOB-FEC", "conductivity": 9.6, "stability": 77, "timestamp": "2024-12-31T09:00:19Z"},
+    {"trial_id": 420, "compound": "LiFSI-FEC+A(2%)", "conductivity": 13.8, "stability": 91, "timestamp": "2024-12-31T09:00:20Z", "highlight": true, "alert": "OPTIMAL_FOUND"}
+  ],
+  "clusters": [
+    {
+      "name": "Low Performance",
+      "range": {"conductivity": [0, 7], "stability": [0, 50]},
+      "color": "#ff6b6b"
+    },
+    {
+      "name": "Standard",
+      "range": {"conductivity": [7, 10], "stability": [50, 70]},
+      "color": "#ffd93d"
+    },
+    {
+      "name": "High Performance",
+      "range": {"conductivity": [10, 15], "stability": [70, 100]},
+      "color": "#6bcb77"
+    }
+  ]
+}
